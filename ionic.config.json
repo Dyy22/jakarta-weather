@@ -1,0 +1,7 @@
+{
+  "name": "jakarta-weather",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "vue-vite"
+}
